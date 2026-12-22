@@ -10,7 +10,6 @@
 - Interested in data analytics, data visualization, and business intelligence.
 - Passionate about Artificial Intelligence and Machine Learning.
 - Currently learning Advanced React, Next.js, and Machine Learning.
--  My goal is to use AI/ML and technology to address real-world challenges, particularly in Africa.
 
 ## Links
 
@@ -57,7 +56,7 @@
 <tr>
 <td width="50%" align="center" valign="top">
 
-<img src="./assets/team-oreo.png" width="100%" alt="Team Oreo Restaurant Analytics Dashboard">
+<img src="./team-oreo.png" width="100%" alt="Team Oreo Restaurant Analytics Dashboard">
 
 <h3>Team Oreo</h3>
 
@@ -82,7 +81,7 @@ Python · Pandas · Power BI · DAX
 
 <td width="50%" align="center" valign="top">
 
-<img src="./assets/hemin.png" width="100%" alt="Hemin HR and HCM System">
+<img src="./hemin.png" width="100%" alt="Hemin HR and HCM System">
 
 <h3>Hemin</h3>
 
@@ -111,7 +110,7 @@ Next.js · React · NestJS · Prisma · PostgreSQL
 <tr>
 <td colspan="2" align="center" valign="top">
 
-<img src="./assets/portfolio.png" width="85%" alt="Eyerusalem Personal Portfolio Website">
+<img src="./portfolio.png" width="85%" alt="Eyerusalem Personal Portfolio Website">
 
 <h3>Personal Portfolio Website</h3>
 
@@ -120,8 +119,7 @@ My personal website showcasing my professional background, technical skills, and
 </p>
 
 <a href="https://nolawit23.github.io/Eyerusalempersonal_website/">🌐 Live Website</a>
-&nbsp; | &nbsp;
-<a href="https://github.com/nolawit23/personal_website">🔗 Source Code</a>
+
 
 <p>
 <b>Tags:</b><br>
@@ -157,6 +155,3 @@ HTML · CSS · JavaScript
 
 ---
 
-<p align="center">
-  <i>Learning, building, and growing one project at a time. 🚀</i>
-</p>
